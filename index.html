@@ -105,7 +105,7 @@ section{padding:80px 2rem;}
 .proj-tags{display:flex;flex-wrap:wrap;gap:6px;}
 .proj-tag{background:var(--pill-bg);color:var(--pill-text);padding:3px 10px;border-radius:12px;font-size:0.75rem;}
 .proj-footer{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;}
-.proj-tags-wrap{display:flex;flex-wrap:wrap;gap:6px;}
+.proj-tags-wrap{display:flex;flex-wrap:wrap;gap:6px;flex:1;min-width:0;}
 .proj-gh{font-size:0.78rem;font-weight:600;color:var(--muted);white-space:nowrap;margin-left:12px;transition:color 0.2s;}
 .proj-gh:hover{color:var(--text);}
 .proj-private{font-size:0.75rem;color:var(--muted);white-space:nowrap;margin-left:12px;opacity:0.7;}
@@ -238,6 +238,10 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
           <div class="detail-value">MSc Computer Science (AI) — University of Pisa</div>
         </div>
         <div class="detail-item">
+          <div class="detail-label">Languages</div>
+          <div class="detail-value">English (fluent) · Bengali (native) · Italian (A2)</div>
+        </div>
+        <div class="detail-item">
           <div class="detail-label">Email</div>
           <div class="detail-value"><a href="mailto:kazisohrab73@gmail.com" style="color:var(--text);text-decoration:underline;">kazisohrab73@gmail.com</a></div>
         </div>
@@ -264,11 +268,15 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
           </div>
         </div>
         <ul class="exp-bullets">
-          <li>Designed and deployed Agentic LLM systems integrating OpenAI, Claude, Gemini, and Grok APIs for production conversational applications.</li>
-          <li>Built scalable RAG pipelines using Qdrant and Elasticsearch, improving factual grounding and reducing hallucination rates.</li>
-          <li>Defined evaluation frameworks and measurable success metrics (accuracy, latency, relevance) to benchmark LLM performance.</li>
-          <li>Designed n8n-based AI workflow orchestration for multi-agent routing and automated quality monitoring.</li>
-          <li>Deployed containerized AI services using Docker on AWS; leveraged Azure ML for model evaluation workflows.</li>
+          <li>Designed and deployed agentic LLM systems integrating OpenAI, Anthropic (Claude), Gemini, and Grok APIs for production conversational applications.</li>
+          <li>Built scalable RAG pipelines using Qdrant and Elasticsearch, improving factual grounding and reducing hallucination rates through structured retrieval, chunking design, and prompt engineering.</li>
+          <li>Developed GO2B, an AI-powered grant intelligence platform with a conversational agent, pgvector semantic search, and a structured evaluation framework.</li>
+          <li>Built NaviSafe Docs, a production AI service that classifies and extracts data from Italian compliance documents (OCR, text classifier, Claude fallback), raising type recognition from 14 to 74 of 80 reviewed files; deployed on AWS Lambda.</li>
+          <li>Led an end-to-end Text-to-SQL fine-tuning pipeline for Valmet: synthetic data generation with multi-model benchmarking and QLoRA fine-tuning of Qwen3 (0.6B–4B) on live PostgreSQL queries.</li>
+          <li>Built a dual-interface MCP Server + FastAPI REST API for graph-based component connectivity analysis (piping/wiring systems); deployed via Docker on Render.</li>
+          <li>Defined evaluation frameworks with measurable success metrics (accuracy, latency, relevance, regression detection) to benchmark and iterate on LLM performance.</li>
+          <li>Designed n8n-based AI workflow orchestration for multi-agent routing, Elasticsearch integration, and automated quality monitoring.</li>
+          <li>Deployed containerised AI services with Docker on AWS; leveraged Azure ML for experimentation and model evaluation workflows.</li>
         </ul>
       </div>
       <div class="exp-gap"></div>
@@ -300,39 +308,51 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
     <div class="section-title">Technical Skills</div>
     <div class="skills-grid">
       <div class="skill-card">
-        <h4>Programming</h4>
+        <h4>LLM &amp; AI</h4>
         <div class="skill-pills">
-          <span class="skill-pill">Python</span><span class="skill-pill">Java</span><span class="skill-pill">JavaScript</span><span class="skill-pill">C++</span><span class="skill-pill">C</span>
+          <span class="skill-pill">Agentic AI</span><span class="skill-pill">LLM Fine-Tuning (QLoRA / LoRA / SFT / GRPO)</span><span class="skill-pill">Synthetic Data Generation</span><span class="skill-pill">Context Engineering</span><span class="skill-pill">RAG</span><span class="skill-pill">Prompt Engineering</span><span class="skill-pill">LLM Evaluation</span><span class="skill-pill">NLP</span><span class="skill-pill">Reinforcement Learning</span>
         </div>
       </div>
       <div class="skill-card">
-        <h4>AI / ML</h4>
+        <h4>LLM APIs &amp; Frameworks</h4>
         <div class="skill-pills">
-          <span class="skill-pill">Agentic AI</span><span class="skill-pill">LLM Systems</span><span class="skill-pill">RAG</span><span class="skill-pill">NLP</span><span class="skill-pill">Reinforcement Learning</span><span class="skill-pill">Neural Networks</span>
+          <span class="skill-pill">OpenAI</span><span class="skill-pill">Anthropic (Claude)</span><span class="skill-pill">Gemini</span><span class="skill-pill">Grok</span><span class="skill-pill">LangChain</span><span class="skill-pill">MCP / FastMCP</span><span class="skill-pill">Unsloth</span><span class="skill-pill">TRL</span><span class="skill-pill">vLLM</span><span class="skill-pill">HuggingFace</span>
         </div>
       </div>
       <div class="skill-card">
-        <h4>LLM APIs</h4>
+        <h4>ML / DL</h4>
         <div class="skill-pills">
-          <span class="skill-pill">OpenAI</span><span class="skill-pill">Anthropic (Claude)</span><span class="skill-pill">Gemini</span><span class="skill-pill">Grok</span>
+          <span class="skill-pill">PyTorch</span><span class="skill-pill">TensorFlow</span><span class="skill-pill">Keras</span><span class="skill-pill">scikit-learn</span><span class="skill-pill">YOLOv8</span><span class="skill-pill">OpenCV</span><span class="skill-pill">Tesseract OCR</span><span class="skill-pill">Neural Networks</span>
         </div>
       </div>
       <div class="skill-card">
-        <h4>Frameworks</h4>
+        <h4>LLMOps / MLOps</h4>
         <div class="skill-pills">
-          <span class="skill-pill">LangChain</span><span class="skill-pill">PyTorch</span><span class="skill-pill">TensorFlow</span><span class="skill-pill">scikit-learn</span><span class="skill-pill">NumPy</span><span class="skill-pill">Pandas</span>
+          <span class="skill-pill">Docker</span><span class="skill-pill">AWS (EC2, Lambda)</span><span class="skill-pill">Azure ML</span><span class="skill-pill">MLflow</span><span class="skill-pill">TensorBoard</span><span class="skill-pill">TF Serving</span><span class="skill-pill">Langfuse</span><span class="skill-pill">Modal</span><span class="skill-pill">n8n</span>
         </div>
       </div>
       <div class="skill-card">
-        <h4>Cloud & MLOps</h4>
+        <h4>DevOps &amp; Cloud</h4>
         <div class="skill-pills">
-          <span class="skill-pill">AWS</span><span class="skill-pill">Azure ML</span><span class="skill-pill">Docker</span><span class="skill-pill">n8n</span><span class="skill-pill">Qdrant</span><span class="skill-pill">Elasticsearch</span>
+          <span class="skill-pill">CI/CD (GitHub Actions, GitLab CI)</span><span class="skill-pill">Terraform</span><span class="skill-pill">AWS ECS Fargate</span><span class="skill-pill">ECR</span><span class="skill-pill">RDS</span><span class="skill-pill">CloudFront</span><span class="skill-pill">IAM</span><span class="skill-pill">Trivy</span>
         </div>
       </div>
       <div class="skill-card">
-        <h4>Web & Databases</h4>
+        <h4>Data &amp; Visualisation</h4>
         <div class="skill-pills">
-          <span class="skill-pill">FastAPI</span><span class="skill-pill">Django</span><span class="skill-pill">Vue.js</span><span class="skill-pill">REST APIs</span><span class="skill-pill">PostgreSQL</span><span class="skill-pill">MySQL</span>
+          <span class="skill-pill">Pandas</span><span class="skill-pill">NumPy</span><span class="skill-pill">Matplotlib</span><span class="skill-pill">Seaborn</span><span class="skill-pill">Jupyter</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>Vector &amp; Search</h4>
+        <div class="skill-pills">
+          <span class="skill-pill">Qdrant</span><span class="skill-pill">Elasticsearch</span><span class="skill-pill">pgvector</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <h4>Backend &amp; Web</h4>
+        <div class="skill-pills">
+          <span class="skill-pill">Python</span><span class="skill-pill">FastAPI</span><span class="skill-pill">Flask</span><span class="skill-pill">Streamlit</span><span class="skill-pill">Django</span><span class="skill-pill">Laravel</span><span class="skill-pill">Java</span><span class="skill-pill">C++</span><span class="skill-pill">JavaScript</span><span class="skill-pill">REST APIs</span><span class="skill-pill">PostgreSQL</span><span class="skill-pill">MySQL</span><span class="skill-pill">React</span><span class="skill-pill">Vue.js</span><span class="skill-pill">Inertia.js</span>
         </div>
       </div>
     </div>
@@ -347,7 +367,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
     <div class="proj-grid">
       <div class="proj-card">
         <div class="proj-icon">🏛️</div>
-        <div class="proj-title">G02B — Grant Intelligence Platform</div>
+        <div class="proj-title">GO2B — Grant Intelligence Platform</div>
         <div class="proj-subtitle">AI-Powered Grant Discovery · Nautical Industry Association</div>
         <p class="proj-desc">Full-stack grant management platform helping member companies discover and apply to relevant public and private funding opportunities. Built "Assistente GO2B" — a conversational AI agent with multi-turn dialogue, tool-calling (semantic search + operator routing), and SSE streaming, with persistent conversation history and full audit trail. Implemented pgvector-powered semantic search on funding calls and expert contacts using OpenAI Ada-002 embeddings. Designed a taxonomy reconciliation system for structured company profiling and an evaluation framework measuring precision, recall, MRR, and operator accuracy.</p>
         <div class="proj-footer">
@@ -360,7 +380,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
       <div class="proj-card">
         <div class="proj-icon">🗄️</div>
         <div class="proj-title">Text-to-SQL for Manufacturing</div>
-        <div class="proj-subtitle">SFT + GRPO + Synthetic Data</div>
+        <div class="proj-subtitle">SFT + GRPO + Synthetic Data · Valmet</div>
         <p class="proj-desc">Fine-tuned small language models (Qwen3 0.6B–4B) to convert natural language questions into SQL queries over real manufacturing databases. Built a modular synthetic data pipeline using Claude Haiku with 6 user personas and 6 query intents, generating ~1000 validated training examples. Pushed beyond the SFT ceiling (~83.7%) with GRPO — execution-based reward training against a real PostgreSQL database — reaching 87.2% pass rate on the held-out eval set.</p>
         <div class="proj-footer">
           <div class="proj-tags-wrap">
@@ -370,9 +390,21 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
         </div>
       </div>
       <div class="proj-card">
+        <div class="proj-icon">📄</div>
+        <div class="proj-title">NaviSafe Docs</div>
+        <div class="proj-subtitle">AI Document Classification &amp; Extraction · Navigo Digitale</div>
+        <p class="proj-desc">Production service that classifies Italian compliance documents (DURC, F24 receipts, Visura camerale, ID cards, insurance policies, employment contracts) from PDF and image uploads and extracts their data into JSON-schema-validated fields. Local-first pipeline: per-page embedded text or Tesseract OCR, a TF-IDF + logistic-regression text classifier with a reject option, and rule-based extraction (layout rules, codice fiscale check digits, ID/passport MRZ parsing) with a status per field; Claude vision runs only as a fallback when validation fails. Raised document-type recognition on 80 manually reviewed files from 14 to 74, validated with 5-seed cross-validation on 600+ labelled documents and Langfuse cost tracking. Deployed on AWS Lambda behind CloudFront with Secrets Manager, CloudWatch alarms and a GitLab CI quality gate.</p>
+        <div class="proj-footer">
+          <div class="proj-tags-wrap">
+            <span class="proj-tag">Python</span><span class="proj-tag">FastAPI</span><span class="proj-tag">Tesseract OCR</span><span class="proj-tag">OpenCV</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">Claude</span><span class="proj-tag">Langfuse</span><span class="proj-tag">AWS Lambda</span><span class="proj-tag">CloudFront</span><span class="proj-tag">GitLab CI</span>
+          </div>
+          <span class="proj-private">🔒 Private — company project</span>
+        </div>
+      </div>
+      <div class="proj-card">
         <div class="proj-icon">🤖</div>
         <div class="proj-title">Hydracon</div>
-        <div class="proj-subtitle">Agentic Conversational AI + RAG</div>
+        <div class="proj-subtitle">Agentic Conversational AI + RAG · ATS</div>
         <p class="proj-desc">Production-grade AI assistant for a marine services company providing instant technical support for water-system pipelines. Designed an agentic architecture combining LLM reasoning with structured retrieval workflows. Built OCR, document ingestion, and embedding pipelines for large technical manuals.</p>
         <div class="proj-footer">
           <div class="proj-tags-wrap">
@@ -382,15 +414,27 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
         </div>
       </div>
       <div class="proj-card">
-        <div class="proj-icon">🐄</div>
-        <div class="proj-title">Cattle Weight Prediction</div>
-        <div class="proj-subtitle">Computer Vision + Supervised ML</div>
-        <p class="proj-desc">ML solution to predict cattle weight from a single side-profile image. Trained and evaluated computer vision and supervised ML models using structured validation. Integrated inference pipeline into a Django-based application for real-time predictions.</p>
+        <div class="proj-icon">⚙️</div>
+        <div class="proj-title">Laravel Notes — CI/CD &amp; AWS with Terraform</div>
+        <div class="proj-subtitle">DevOps · Infrastructure as Code</div>
+        <p class="proj-desc">GitHub Actions CI/CD pipeline with automated tests (Pest), static analysis (PHPStan, Pint), multi-stage Docker builds and Trivy security scanning; only scanned images are pushed to GHCR and Amazon ECR with immutable commit-SHA tags. Automated deployment to AWS ECS Fargate behind an ALB using OIDC (no stored keys), a manual approval gate, one-off migration tasks and rollout monitoring with rollback detection. Infrastructure provisioned with Terraform: multi-AZ VPC, RDS PostgreSQL in private subnets, least-privilege IAM, Secrets Manager and remote state in S3.</p>
         <div class="proj-footer">
           <div class="proj-tags-wrap">
-            <span class="proj-tag">Computer Vision</span><span class="proj-tag">Supervised ML</span><span class="proj-tag">Django</span><span class="proj-tag">Flutter</span>
+            <span class="proj-tag">GitHub Actions</span><span class="proj-tag">Docker</span><span class="proj-tag">Terraform</span><span class="proj-tag">AWS ECS Fargate</span><span class="proj-tag">ECR</span><span class="proj-tag">RDS</span><span class="proj-tag">Trivy</span><span class="proj-tag">Laravel</span>
           </div>
-          <span class="proj-private">🔒 Private — company project</span>
+          <a href="https://github.com/kazisohrabuddintitu/laravel-notes-devops" target="_blank" class="proj-gh">↗ GitHub</a>
+        </div>
+      </div>
+      <div class="proj-card">
+        <div class="proj-icon">🕸️</div>
+        <div class="proj-title">Graph MCP Server</div>
+        <div class="proj-subtitle">Dual-Interface Graph Analysis · ATS</div>
+        <p class="proj-desc">Dual-interface system exposing both an MCP Server (Model Context Protocol) and a FastAPI REST API for piping/wiring component connectivity analysis, with BFS-based path finding, neighbour discovery and flexible component resolution. Deployed via Docker on Render with nginx.</p>
+        <div class="proj-footer">
+          <div class="proj-tags-wrap">
+            <span class="proj-tag">MCP / FastMCP</span><span class="proj-tag">FastAPI</span><span class="proj-tag">Python</span><span class="proj-tag">Docker</span><span class="proj-tag">Render</span><span class="proj-tag">Graph Algorithms</span>
+          </div>
+          <a href="https://github.com/kazisohrabuddintitu/ATS_MCP" target="_blank" class="proj-gh">↗ GitHub</a>
         </div>
       </div>
       <div class="proj-card">
@@ -406,42 +450,6 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
         </div>
       </div>
       <div class="proj-card">
-        <div class="proj-icon">👕</div>
-        <div class="proj-title">SR Clothing</div>
-        <div class="proj-subtitle">Full-Stack E-Commerce Platform</div>
-        <p class="proj-desc">End-to-end e-commerce platform for a clothing brand with product browsing, cart management, order processing, and customer reviews. Features a Filament-powered admin dashboard for inventory and order fulfillment, backed by a Laravel REST API and Vue 3 SPA frontend.</p>
-        <div class="proj-footer">
-          <div class="proj-tags-wrap">
-            <span class="proj-tag">Laravel</span><span class="proj-tag">Vue.js</span><span class="proj-tag">MySQL</span><span class="proj-tag">Docker</span><span class="proj-tag">REST API</span>
-          </div>
-          <a href="https://github.com/kazisohrabuddintitu/SR-The-Clothing-Shop" target="_blank" class="proj-gh">↗ GitHub</a>
-        </div>
-      </div>
-      <div class="proj-card">
-        <div class="proj-icon">🏭</div>
-        <div class="proj-title">Queue Management System</div>
-        <div class="proj-subtitle">Enterprise Order & Logistics Backend</div>
-        <p class="proj-desc">Django REST API backend for managing the full lifecycle of sales orders at a building materials company — from order placement and vehicle assignment through pre/post-load weight tracking and packer inventory management. Supports multi-role users, sales reporting, and real-time warehouse stock visibility.</p>
-        <div class="proj-footer">
-          <div class="proj-tags-wrap">
-            <span class="proj-tag">Django</span><span class="proj-tag">REST API</span><span class="proj-tag">Python</span><span class="proj-tag">Docker</span><span class="proj-tag">PostgreSQL</span>
-          </div>
-          <span class="proj-private">🔒 Private — company project</span>
-        </div>
-      </div>
-      <div class="proj-card">
-        <div class="proj-icon">🍽️</div>
-        <div class="proj-title">Restaurant Management</div>
-        <div class="proj-subtitle">Full-Stack Web Application</div>
-        <p class="proj-desc">Full-stack restaurant management system handling orders, products, and user accounts. Built with a Django REST API backend and Vue.js frontend, containerized with Docker for straightforward deployment and scalability.</p>
-        <div class="proj-footer">
-          <div class="proj-tags-wrap">
-            <span class="proj-tag">Django</span><span class="proj-tag">Vue.js</span><span class="proj-tag">PostgreSQL</span><span class="proj-tag">Docker</span><span class="proj-tag">REST API</span>
-          </div>
-          <a href="https://github.com/kazisohrabuddintitu/Restaurant" target="_blank" class="proj-gh">↗ GitHub</a>
-        </div>
-      </div>
-      <div class="proj-card">
         <div class="proj-icon">💬</div>
         <div class="proj-title">PDF ChatBot</div>
         <div class="proj-subtitle">Conversational AI + Document Q&A</div>
@@ -451,30 +459,6 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
             <span class="proj-tag">Django</span><span class="proj-tag">Streamlit</span><span class="proj-tag">Hugging Face</span><span class="proj-tag">NLP</span><span class="proj-tag">PDF</span>
           </div>
           <a href="https://github.com/kazisohrabuddintitu/ChatBot" target="_blank" class="proj-gh">↗ GitHub</a>
-        </div>
-      </div>
-      <div class="proj-card">
-        <div class="proj-icon">🛒</div>
-        <div class="proj-title">Teebay</div>
-        <div class="proj-subtitle">Marketplace + Rental Platform</div>
-        <p class="proj-desc">Full-stack marketplace web app where users can buy, sell, and rent products. Features user authentication, product listings management, rental and purchase transaction flows, and personal inventory tracking — built with a GraphQL API and React frontend.</p>
-        <div class="proj-footer">
-          <div class="proj-tags-wrap">
-            <span class="proj-tag">React.js</span><span class="proj-tag">GraphQL</span><span class="proj-tag">Express.js</span><span class="proj-tag">PostgreSQL</span><span class="proj-tag">Prisma</span>
-          </div>
-          <a href="https://github.com/kazisohrabuddintitu/Teebay" target="_blank" class="proj-gh">↗ GitHub</a>
-        </div>
-      </div>
-      <div class="proj-card">
-        <div class="proj-icon">🏋️</div>
-        <div class="proj-title">IUB GYM</div>
-        <div class="proj-subtitle">Gym Management Web App</div>
-        <p class="proj-desc">Web-based gym management and information system for a university gymnasium. Features membership registration, time-slot-based access scheduling, fitness class listings (yoga, HIIT, bodybuilding, etc.), equipment catalog, trainer profiles, and payment integration including bKash mobile payments.</p>
-        <div class="proj-footer">
-          <div class="proj-tags-wrap">
-            <span class="proj-tag">Vue.js</span><span class="proj-tag">Vite</span><span class="proj-tag">Tailwind CSS</span><span class="proj-tag">Vue Router</span>
-          </div>
-          <a href="https://github.com/kazisohrabuddintitu/IUBGYM" target="_blank" class="proj-gh">↗ GitHub</a>
         </div>
       </div>
     </div>
@@ -493,7 +477,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
           <div class="edu-degree">MSc in Computer Science — Artificial Intelligence</div>
         </div>
         <div class="edu-right">
-          <div class="edu-date">Sept 2025 – Present</div>
+          <div class="edu-date">Sept 2025 – Expected 2027</div>
           <div class="edu-loc">Pisa, Italy</div>
         </div>
       </div>
@@ -513,7 +497,7 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:1.5rem 2
           <div class="edu-degree">BSc in Computer Science and Engineering — CGPA: 3.92 / 4.00</div>
         </div>
         <div class="edu-right">
-          <div class="edu-date">Completed</div>
+          <div class="edu-date">Graduated 2023</div>
           <div class="edu-loc">Dhaka, Bangladesh</div>
         </div>
       </div>
